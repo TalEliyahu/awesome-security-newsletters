@@ -43,6 +43,8 @@ Periodic cyber security newsletters that capture the latest news, summaries of c
 - [Venture in Security](https://ventureinsecurity.net/) - A free weekly newsletter about the business side of security (startups, ecosystem, venture capital, investing, markets etc.)
 
 - [MI-One by Metron Security](https://hub.metronlabs.com/newsletter/) - It's your exclusive monthly peek into the inner world of security system integrations and automation.
+
+- [Industrial Cyber Brief](https://brief.girder.in/) - A morning briefing on industrial (OT/ICS) cyber security: what changed, how soon to act, and what to do. Weekly edition on Mondays.
    
 ## News Newsletters 
 
