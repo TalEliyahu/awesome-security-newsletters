@@ -43,6 +43,8 @@ Periodic cyber security newsletters that capture the latest news, summaries of c
 - [Venture in Security](https://ventureinsecurity.net/) - A free weekly newsletter about the business side of security (startups, ecosystem, venture capital, investing, markets etc.)
 
 - [MI-One by Metron Security](https://hub.metronlabs.com/newsletter/) - It's your exclusive monthly peek into the inner world of security system integrations and automation.
+
+- [CyberBlast](https://cyberblast.co/) - A daily email of cybersecurity jobs read from company career pages: SOC, security engineering, pen testing, cloud security, GRC, incident response and AppSec. Company names and apply links are for paying members.
    
 ## News Newsletters 
 
