@@ -43,8 +43,10 @@ Periodic cyber security newsletters that capture the latest news, summaries of c
 - [Venture in Security](https://ventureinsecurity.net/) - A free weekly newsletter about the business side of security (startups, ecosystem, venture capital, investing, markets etc.)
 
 - [MI-One by Metron Security](https://hub.metronlabs.com/newsletter/) - It's your exclusive monthly peek into the inner world of security system integrations and automation.
-   
-## News Newsletters 
+
+- [Xcelcor](https://xcelcor.com/) - Plain-English security news for people without a security team: scam alerts, data breaches, exploited flaws and free no-sign-up checks (FTC phone lookup, website checker, SPF/DKIM/DMARC grader). Weekly newsletter, plus a free API/MCP server.
+
+## News Newsletters
 
 - [The CyberSecurity Club](https://thecybersecurityclub.beehiiv.com/) - Provides a short summary on all the key topics you may have missed for the week, covering threat intelligence, cybersecurity trends & insights, regulatory developments and vulnerability news.
 
