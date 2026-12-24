@@ -65,6 +65,7 @@ Periodic cyber security newsletters that capture the latest news, summaries of c
 - [Unsupervised Learning Community](https://danielmiessler.com/newsletter/) - Daniel spends 20+ hours a week consuming content, and every Monday morning he sends a summary of the most important stories - Daniel Miessler [(@DanielMiessler)](https://twitter.com/DanielMiessler)
 
 - [IT Security Weekend Catch Up](https://badcyber.com/) - Every week BadCyber [(@badcybercom](https://twitter.com/badcybercom) put together a curated list of all important security news in one place.
+- [Lynx Tech Blog — Security Research](https://blog.lynxflow.co/en/categories/security-research/) - Bilingual AI & cybersecurity research digest with English RSS feed (`https://blog.lynxflow.co/en/index.xml`) and companion Telegram channel (`https://t.me/Lx_groups`).
 
 ## LinkedIn Groups:
 
